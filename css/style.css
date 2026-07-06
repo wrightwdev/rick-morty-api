@@ -1,0 +1,107 @@
+/* ===== Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+/* ===== Página ===== */
+body {
+  padding: 5px;
+  background-color: #eee;
+}
+
+h1,h2 {
+  margin: 10px 15px;
+}
+
+hr {
+  margin: 20px;
+}
+
+/* ===== Formulário ===== */
+form {
+
+  margin: 20px;
+}
+
+label {
+
+  padding-left: 25px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-right: 25px;
+}
+
+
+#inputvalor {
+  width: 100px;
+  padding: 10px 14px;
+
+  border: none;
+  outline: none;
+  border-radius: 6px;
+
+  box-shadow: 0 0 2px rgb(24, 23, 23);
+}
+
+/* ===== Botão ===== */
+button {
+  width: 220px;
+  margin: 5px 25px;
+  padding: 10px 14px;
+
+  border: none;
+  outline: none;
+  border-radius: 6px;
+
+  box-shadow: 0 0 2px rgb(24, 23, 23);
+  transition: 0.2s ease-in-out;
+  cursor: pointer;
+}
+
+button:hover {
+  transform: scale(1.03);
+}
+
+.hidden {
+  display: none !important;
+
+}
+
+main {
+  display: flex;
+  justify-content: center;
+}
+
+/* ===== Card ===== */
+#card,
+#location {
+  display: flex;
+  flex-direction: row;
+  word-break: break-word;
+  width: 600px;
+  height: 318px;
+  margin: 20px;
+  padding: 2px;
+  border: 1px solid gray;
+  border-radius: 6px;
+  box-shadow: 0 0 6px #111111;
+}
+
+#location {
+  text-align: center;
+}
+
+#location img {
+  width: 100%;
+  margin: 6px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.card-content {
+  margin: 5px;
+}

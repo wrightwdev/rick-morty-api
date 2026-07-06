@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="./assets/atom.svg">
+  <link rel="stylesheet" href="css/style.css">
+
+  <title>Busca de Personagens | Rick and Morty</title>
+</head>
+
+<body>
+
+  <form id="form">
+    <h1>Busca de Personagens</h1>
+    <label for="inputvalor">ID do personagem:</label>
+    <input type="number" id="inputvalor" min="0" step="1" placeholder="Ex.: 20" required>
+    <hr>
+    <h2>Filtros:</h2>
+    <label><input type="checkbox" name="filtro" id="name">Nome</label>
+    <label><input type="checkbox" name="filtro" id="status">Status</label>
+    <label><input type="checkbox" name="filtro" id="species">Espécie</label>
+    <label><input type="checkbox" name="filtro" id="gender">Gênero</label>
+    <label><input type="checkbox" name="filtro" id="origin">Origem</label>
+    <label><input type="checkbox" name="filtro" id="episode">Episódios</label>
+
+    <hr>
+    <button id="btn-Enviar" type="submit">Pesquisar</button>
+    <button id="btn-Limpar" type="reset">Limpar</button>
+  </form>
+  <main>
+    <div id="card" class="hidden">
+      <section class="card-content">
+        <img src="" alt="Personagem" id="img">
+      </section>
+      <section class="card-content">
+        <p id="labelName" name="grouplbl"></p>
+        <p id="labelStatus" name="grouplbl"></p>
+        <p id="labelSpecies" name="grouplbl"></p>
+        <p id="labelGender" name="grouplbl"></p>
+        <p id="labelOrigin" name="grouplbl"></p>
+        <p id="labelEpisode" name="grouplbl"></p>
+      </section>
+    </div>
+    <div id="location" class="hidden">
+      <img alt="Planeta de origem" id="imgPlaneta">
+      <p id="contentLocal"></p>
+
+    </div>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+
+</html>
