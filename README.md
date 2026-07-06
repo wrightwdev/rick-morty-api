@@ -39,8 +39,6 @@ Aplicação web desenvolvida com JavaScript puro que consome a API pública do R
 
 Durante este projeto pratiquei:
 
-## Aprendizados
-
 - Consumo de API com fetch
 - Uso de async/await
 - Manipulação do DOM
